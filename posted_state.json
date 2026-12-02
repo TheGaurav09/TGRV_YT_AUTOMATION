@@ -1,3 +1,17 @@
 {
-  "posted": {}
+  "posted": {
+    "ep38": {
+      "title": "Why Is There a Hole in Your Airplane Window?",
+      "video_file_id": "1-HAsNNpi_WFvofaJv6TxHCCMtSj4GBji",
+      "thumbnail_file_id": "1NgKhN1XHW0E8LKjaP18wmNPBivi3HDfR",
+      "posted_at_ist": "2026-12-03 05:21 IST",
+      "ai_reason": "This episode offers an immediate, everyday curiosity hook about a common feature millions of travelers notice, making it an ideal high-engagement kickoff post.",
+      "youtube": {
+        "status": "LIVE",
+        "id": "tcP6y-ivo04",
+        "url": "https://www.youtube.com/shorts/tcP6y-ivo04",
+        "thumbnail_set": true
+      }
+    }
+  }
 }
