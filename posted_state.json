@@ -25,6 +25,19 @@
         "url": "https://www.youtube.com/shorts/wjgVkbAMGQA",
         "thumbnail_set": true
       }
+    },
+    "ep02": {
+      "title": "The Ship Behind \u2018Neither Confirm Nor Deny\u2019",
+      "video_file_id": "1Wtk1aGx0g5t-49OTkKvcD6kuekAfwvYg",
+      "thumbnail_file_id": "1Bt9sSuXNlobBkSdQqkc3JnGc-LjMoyTY",
+      "posted_at_ist": "2026-12-03 11:57 IST",
+      "ai_reason": "Deterministic queue order fallback",
+      "youtube": {
+        "status": "LIVE",
+        "id": "p-lJuYh9KEs",
+        "url": "https://www.youtube.com/shorts/p-lJuYh9KEs",
+        "thumbnail_set": true
+      }
     }
   }
 }
