@@ -38,6 +38,19 @@
         "url": "https://www.youtube.com/shorts/p-lJuYh9KEs",
         "thumbnail_set": true
       }
+    },
+    "ep03": {
+      "title": "Camp Century: The Camp Inside Greenland\u2019s Ice",
+      "video_file_id": "12k1Y0sc5M8NwIfWVPlS_E4x_YTLH1JjC",
+      "thumbnail_file_id": "10DuGNy1jfXJ6KzLzXzT5-oZZ7kQIztV0",
+      "posted_at_ist": "2026-12-03 14:56 IST",
+      "ai_reason": "Deterministic queue order fallback",
+      "youtube": {
+        "status": "LIVE",
+        "id": "AuiCErjNZOs",
+        "url": "https://www.youtube.com/shorts/AuiCErjNZOs",
+        "thumbnail_set": true
+      }
     }
   }
 }
