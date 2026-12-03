@@ -51,6 +51,19 @@
         "url": "https://www.youtube.com/shorts/AuiCErjNZOs",
         "thumbnail_set": true
       }
+    },
+    "ep04": {
+      "title": "The Lake That Made Its Canal Run Backward",
+      "video_file_id": "1Xmh_MHAv72oq2FSyF3LAZf8qWQw3qpQu",
+      "thumbnail_file_id": "1SBeOok8lJqARuMmQwQbmdws8l7QUKY7o",
+      "posted_at_ist": "2026-12-03 17:57 IST",
+      "ai_reason": "Deterministic queue order fallback",
+      "youtube": {
+        "status": "LIVE",
+        "id": "YANCzhmSai0",
+        "url": "https://www.youtube.com/shorts/YANCzhmSai0",
+        "thumbnail_set": true
+      }
     }
   }
 }
