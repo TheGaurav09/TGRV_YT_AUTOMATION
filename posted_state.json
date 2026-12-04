@@ -129,6 +129,19 @@
         "url": "https://www.youtube.com/shorts/rYRqafxv8tg",
         "thumbnail_set": true
       }
+    },
+    "ep08": {
+      "title": "Earth\u2019s Deepest Scientific Borehole, Explained",
+      "video_file_id": "1pxKtQ9Ac5o37uzlHVEob6uB8jc-USj-O",
+      "thumbnail_file_id": "1CZupOKXxRd2dTp3kwrjr42jmZS9D-xmK",
+      "posted_at_ist": "2026-12-04 20:57 IST",
+      "ai_reason": "Deterministic queue order fallback",
+      "youtube": {
+        "status": "LIVE",
+        "id": "u78ViAq7vG4",
+        "url": "https://www.youtube.com/shorts/u78ViAq7vG4",
+        "thumbnail_set": true
+      }
     }
   }
 }
