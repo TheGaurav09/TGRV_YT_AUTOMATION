@@ -77,6 +77,19 @@
         "url": "https://www.youtube.com/shorts/37nv6ga7a6k",
         "thumbnail_set": true
       }
+    },
+    "ep06": {
+      "title": "The Soviets Already Knew About Berlin\u2019s Spy Tunnel",
+      "video_file_id": "1xkA_qlWMCA-FsAcb2AF2L819RzJLvqrc",
+      "thumbnail_file_id": "1vwGAgto6w5Ll2F4_JV3YmhR90PPJPLdw",
+      "posted_at_ist": "2026-12-04 08:57 IST",
+      "ai_reason": "Deterministic queue order fallback",
+      "youtube": {
+        "status": "LIVE",
+        "id": "03csSFAqXs4",
+        "url": "https://www.youtube.com/shorts/03csSFAqXs4",
+        "thumbnail_set": true
+      }
     }
   }
 }
