@@ -103,6 +103,19 @@
         "url": "https://www.youtube.com/shorts/RJwwgecdgTg",
         "thumbnail_set": true
       }
+    },
+    "ep18": {
+      "title": "The Soviet \u2018Ship\u2019 That Flew",
+      "video_file_id": "1BJKVcMA547NtigIGw2us57StWmFDgdB3",
+      "thumbnail_file_id": "1AgfcDWcsFqCYd8mgQ8RoyPrU4nUnc2qy",
+      "posted_at_ist": "2026-12-04 14:56 IST",
+      "ai_reason": "Soviet Cold War engineering stories are the channel's strongest performers, making the mystery of the Caspian Sea Monster a prime fit for engagement.",
+      "youtube": {
+        "status": "LIVE",
+        "id": "BO19tB-RfP8",
+        "url": "https://www.youtube.com/shorts/BO19tB-RfP8",
+        "thumbnail_set": true
+      }
     }
   }
 }
