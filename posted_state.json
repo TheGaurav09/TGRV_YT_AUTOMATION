@@ -116,6 +116,19 @@
         "url": "https://www.youtube.com/shorts/BO19tB-RfP8",
         "thumbnail_set": true
       }
+    },
+    "ep37": {
+      "title": "Why GPS Needs Einstein",
+      "video_file_id": "11n7UgIbTGRlBFo3XVzLh0C2kOdrDnANz",
+      "thumbnail_file_id": "1ZC-5VisN_KRSVTIOjkq2TrezFubXqqjD",
+      "posted_at_ist": "2026-12-04 17:56 IST",
+      "ai_reason": "It combines everyday technology with a high-curiosity physics hook that appeals to popular science audiences, offering topic variety after recent Cold War history uploads.",
+      "youtube": {
+        "status": "LIVE",
+        "id": "rYRqafxv8tg",
+        "url": "https://www.youtube.com/shorts/rYRqafxv8tg",
+        "thumbnail_set": true
+      }
     }
   }
 }
