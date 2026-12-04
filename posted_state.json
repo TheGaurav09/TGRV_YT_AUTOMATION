@@ -90,6 +90,19 @@
         "url": "https://www.youtube.com/shorts/03csSFAqXs4",
         "thumbnail_set": true
       }
+    },
+    "ep07": {
+      "title": "Why the Door to Hell Grew Dimmer",
+      "video_file_id": "1byyjZNJY3mJlhgKimCsr7pfxnEE53n13",
+      "thumbnail_file_id": "15Fg8lKm708Kz3aokSV2JniY5_tWIhVJN",
+      "posted_at_ist": "2026-12-04 11:57 IST",
+      "ai_reason": "Deterministic queue order fallback",
+      "youtube": {
+        "status": "LIVE",
+        "id": "RJwwgecdgTg",
+        "url": "https://www.youtube.com/shorts/RJwwgecdgTg",
+        "thumbnail_set": true
+      }
     }
   }
 }
