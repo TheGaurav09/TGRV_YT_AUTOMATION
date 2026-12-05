@@ -194,6 +194,19 @@
         "url": "https://www.youtube.com/shorts/0o1Oo1WcU-w",
         "thumbnail_set": true
       }
+    },
+    "ep14": {
+      "title": "Why Biosphere 2 Lost Its Oxygen",
+      "video_file_id": "14F97Miz5koS_aDJp7unzM5p5j4rvJEAn",
+      "thumbnail_file_id": "1qgozyFTCUD41pqX_WD6aTjQZjXGVOLRJ",
+      "posted_at_ist": "2026-12-05 20:56 IST",
+      "ai_reason": "It capitalizes on the channel's highest-performing theme of extreme science and engineering experiments while delivering a compelling, high-curiosity hook that contrasts well with recent uploads.",
+      "youtube": {
+        "status": "LIVE",
+        "id": "Oj5hKLbTNrc",
+        "url": "https://www.youtube.com/shorts/Oj5hKLbTNrc",
+        "thumbnail_set": true
+      }
     }
   }
 }
