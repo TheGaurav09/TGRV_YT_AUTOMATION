@@ -168,6 +168,19 @@
         "url": "https://www.youtube.com/shorts/mv3ojjGc8QI",
         "thumbnail_set": true
       }
+    },
+    "ep25": {
+      "title": "Why Pepsi Was Paid in Ships",
+      "video_file_id": "1gGrR5C-crByWO16SMD_5TH_m93CE2fG2",
+      "thumbnail_file_id": "187E-uQoOc2Cx5V2dcnQEhCR9Zj201UB0",
+      "posted_at_ist": "2026-12-05 14:56 IST",
+      "ai_reason": "It leverages the channel's top-performing 'Why' curiosity hook format while introducing a fresh, viral business-geopolitics topic after recent mechanical engineering uploads.",
+      "youtube": {
+        "status": "LIVE",
+        "id": "dNPxLCUMH6Q",
+        "url": "https://www.youtube.com/shorts/dNPxLCUMH6Q",
+        "thumbnail_set": true
+      }
     }
   }
 }
