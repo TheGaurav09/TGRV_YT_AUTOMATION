@@ -220,6 +220,19 @@
         "url": "https://www.youtube.com/shorts/ISNG3aNWEhE",
         "thumbnail_set": true
       }
+    },
+    "ep10": {
+      "title": "Earth\u2019s Forgotten Copper Ring",
+      "video_file_id": "1AmdxBz_sgksQeAc-DLNDjMQfPwxRmajP",
+      "thumbnail_file_id": "1EZv02f9ewjnWIAGJM2ZNCz171tD-B7nd",
+      "posted_at_ist": "2026-12-06 11:56 IST",
+      "ai_reason": "Taps into the channel's top-performing engineering and planetary curiosity niche seen in the borehole video with an irresistible hook about Earth once having an artificial copper ring.",
+      "youtube": {
+        "status": "LIVE",
+        "id": "gjD6GepgZPM",
+        "url": "https://www.youtube.com/shorts/gjD6GepgZPM",
+        "thumbnail_set": true
+      }
     }
   }
 }
