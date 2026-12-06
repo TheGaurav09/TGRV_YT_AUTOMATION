@@ -259,6 +259,19 @@
         "url": "https://www.youtube.com/shorts/JN0idMMtiEI",
         "thumbnail_set": true
       }
+    },
+    "ep12": {
+      "title": "The Ice Aircraft Carrier Britain Never Built",
+      "video_file_id": "1GqYoIBSE5DbqUrjtp2B3wJo6_OTRdjGN",
+      "thumbnail_file_id": "1drcHZnxx1eDs-6EZTeNBZAyecpJAEaTC",
+      "posted_at_ist": "2026-12-06 20:57 IST",
+      "ai_reason": "Deterministic queue order fallback",
+      "youtube": {
+        "status": "LIVE",
+        "id": "0shQlA4Ern8",
+        "url": "https://www.youtube.com/shorts/0shQlA4Ern8",
+        "thumbnail_set": true
+      }
     }
   }
 }
