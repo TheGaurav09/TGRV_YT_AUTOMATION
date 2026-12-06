@@ -233,6 +233,19 @@
         "url": "https://www.youtube.com/shorts/gjD6GepgZPM",
         "thumbnail_set": true
       }
+    },
+    "ep09": {
+      "title": "The CIA\u2019s Cat Experiment",
+      "video_file_id": "11LCvlCvftOMizqEdQlpjFW1W982dr3rS",
+      "thumbnail_file_id": "1e-zua49sfgqrtroiBFEO7ZQ2f_3-1vIr",
+      "posted_at_ist": "2026-12-06 14:57 IST",
+      "ai_reason": "Deterministic queue order fallback",
+      "youtube": {
+        "status": "LIVE",
+        "id": "KlCcpi3JEVs",
+        "url": "https://www.youtube.com/shorts/KlCcpi3JEVs",
+        "thumbnail_set": true
+      }
     }
   }
 }
