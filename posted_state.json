@@ -246,6 +246,19 @@
         "url": "https://www.youtube.com/shorts/KlCcpi3JEVs",
         "thumbnail_set": true
       }
+    },
+    "ep11": {
+      "title": "The Stump That Changed Korea\u2019s Border Rules",
+      "video_file_id": "1MX6Hb13oAbSYp98sFO0eeJ5DbQYtdpHR",
+      "thumbnail_file_id": "1VbfHw_rqpKia3-DOwEGc0y_Z6al4QYhD",
+      "posted_at_ist": "2026-12-06 17:57 IST",
+      "ai_reason": "Deterministic queue order fallback",
+      "youtube": {
+        "status": "LIVE",
+        "id": "JN0idMMtiEI",
+        "url": "https://www.youtube.com/shorts/JN0idMMtiEI",
+        "thumbnail_set": true
+      }
     }
   }
 }
