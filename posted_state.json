@@ -272,6 +272,19 @@
         "url": "https://www.youtube.com/shorts/0shQlA4Ern8",
         "thumbnail_set": true
       }
+    },
+    "ep13": {
+      "title": "The Night the Sky Turned Red",
+      "video_file_id": "1G_aE4C_dR5w9gnhXY1b841CLEKkEWeUd",
+      "thumbnail_file_id": "1t5NQIqfD3cNGUf7XTz1fE39xwqHl3aEK",
+      "posted_at_ist": "2026-12-07 08:56 IST",
+      "ai_reason": "ep13 features a high-curiosity Cold War space history hook reminiscent of the channel's top-performing upload, 'Earth\u2019s Forgotten Copper Ring'.",
+      "youtube": {
+        "status": "LIVE",
+        "id": "Wrc94ICjgk4",
+        "url": "https://www.youtube.com/shorts/Wrc94ICjgk4",
+        "thumbnail_set": true
+      }
     }
   }
 }
