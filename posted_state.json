@@ -376,6 +376,19 @@
         "url": "https://www.youtube.com/shorts/C1LeVdNVWFE",
         "thumbnail_set": true
       }
+    },
+    "ep27": {
+      "title": "The Data You Don\u2019t See",
+      "video_file_id": "1PnFDaaZyJPdfeTx8EmCnwRYQ-hAy_7Zd",
+      "thumbnail_file_id": "1FtRzKs9G7-Y4O3v-OptO5cZ94v137vHT",
+      "posted_at_ist": "2026-12-08 17:57 IST",
+      "ai_reason": "It offers an irresistible intellectual curiosity hook about survivorship bias, bridging wartime engineering and business strategy while diversifying away from recent brand origin stories.",
+      "youtube": {
+        "status": "LIVE",
+        "id": "MrgcHhTlCuM",
+        "url": "https://www.youtube.com/shorts/MrgcHhTlCuM",
+        "thumbnail_set": true
+      }
     }
   }
 }
