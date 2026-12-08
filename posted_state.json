@@ -363,6 +363,19 @@
         "url": "https://www.youtube.com/shorts/Y1aqNfD67SQ",
         "thumbnail_set": true
       }
+    },
+    "ep26": {
+      "title": "How Lamborghini Actually Started",
+      "video_file_id": "1Z_4e20Z-jEL9zwHoQAI-xWd8F_8niGtM",
+      "thumbnail_file_id": "1dYD_2qj5KI60K2lIV3VKaz4r6jQWF9p0",
+      "posted_at_ist": "2026-12-08 14:57 IST",
+      "ai_reason": "How Lamborghini Actually Started leverages high-performing brand rivalry and business history themes while maintaining topic variety following recent military history content.",
+      "youtube": {
+        "status": "LIVE",
+        "id": "C1LeVdNVWFE",
+        "url": "https://www.youtube.com/shorts/C1LeVdNVWFE",
+        "thumbnail_set": true
+      }
     }
   }
 }
