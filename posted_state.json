@@ -415,6 +415,19 @@
         "url": "https://www.youtube.com/shorts/f2hYjsB3-sc",
         "thumbnail_set": true
       }
+    },
+    "ep15": {
+      "title": "The Real Cat Drop",
+      "video_file_id": "1dcQusV3uXaKDd5Dmguf3DLnDNQyhsd1l",
+      "thumbnail_file_id": "1Oh5YP5bj1KpeCXImglUpB8uitV4-RWZH",
+      "posted_at_ist": "2026-12-09 11:57 IST",
+      "ai_reason": "Deterministic queue order fallback",
+      "youtube": {
+        "status": "LIVE",
+        "id": "vgVxw46hhP0",
+        "url": "https://www.youtube.com/shorts/vgVxw46hhP0",
+        "thumbnail_set": true
+      }
     }
   }
 }
