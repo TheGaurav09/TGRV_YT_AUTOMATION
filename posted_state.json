@@ -454,6 +454,19 @@
         "url": "https://www.youtube.com/shorts/iY_OFycjZ1E",
         "thumbnail_set": true
       }
+    },
+    "ep16": {
+      "title": "The Ghost Army\u2019s Long Wait",
+      "video_file_id": "1GK-3WwZSmamcqRAsUTVepCXfaIpiI2LU",
+      "thumbnail_file_id": "1X0ecibBm-HAQdL-p-hXIl-3Kflc9m-ru",
+      "posted_at_ist": "2026-12-09 20:57 IST",
+      "ai_reason": "Deterministic queue order fallback",
+      "youtube": {
+        "status": "LIVE",
+        "id": "3kt7kIGMj3w",
+        "url": "https://www.youtube.com/shorts/3kt7kIGMj3w",
+        "thumbnail_set": true
+      }
     }
   }
 }
