@@ -1,5 +1,5 @@
 {
-  "generated_at_ist": "2026-12-09 06:19 IST",
+  "generated_at_ist": "2026-12-09 06:27 IST",
   "channel": {
     "id": "UCX5cIa0cJfdNlXsQdB3NVEw",
     "title": "TGRV Labs",
@@ -11,10 +11,10 @@
   },
   "summary": {
     "videos_fetched": 32,
-    "total_views_across_fetched": 21017,
+    "total_views_across_fetched": 20986,
     "total_likes_across_fetched": 252,
     "total_comments_across_fetched": 5,
-    "avg_views_per_video": 656.8,
+    "avg_views_per_video": 655.8,
     "median_views_per_video": 474.5,
     "overall_engagement_rate_pct": 1.22
   },
@@ -28,13 +28,13 @@
     {
       "hour_ist": "20:00 IST",
       "video_count": 6,
-      "avg_views": 771.2,
-      "median_views": 783.5
+      "avg_views": 766.0,
+      "median_views": 768.0
     },
     {
       "hour_ist": "11:00 IST",
       "video_count": 6,
-      "avg_views": 763.2,
+      "avg_views": 763.0,
       "median_views": 766.5
     },
     {
@@ -52,7 +52,7 @@
     {
       "hour_ist": "17:00 IST",
       "video_count": 7,
-      "avg_views": 513.9,
+      "avg_views": 514.0,
       "median_views": 173.0
     }
   ],
@@ -168,7 +168,7 @@
       "duration_iso": "PT33S",
       "duration_sec": 33,
       "privacy": "public",
-      "views": 1411,
+      "views": 1410,
       "likes": 19,
       "comments": 0,
       "like_rate_pct": 1.35,
@@ -352,7 +352,7 @@
       "duration_iso": "PT52S",
       "duration_sec": 52,
       "privacy": "public",
-      "views": 902,
+      "views": 903,
       "likes": 5,
       "comments": 0,
       "like_rate_pct": 0.55,
@@ -393,12 +393,12 @@
       "duration_iso": "PT38S",
       "duration_sec": 38,
       "privacy": "public",
-      "views": 597,
+      "views": 566,
       "likes": 10,
       "comments": 0,
-      "like_rate_pct": 1.68,
+      "like_rate_pct": 1.77,
       "comment_rate_pct": 0.0,
-      "engagement_rate_pct": 1.68,
+      "engagement_rate_pct": 1.77,
       "tags": [],
       "description_preview": "Before the PlayStation you know, Sony built a prototype that took Super Nintendo cartridges and discs. The hardware never shipped, but the name did.  #TGRVLABS ",
       "url": "https://www.youtube.com/shorts/bt90qgeQ6Y8"

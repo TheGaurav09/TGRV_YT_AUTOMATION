@@ -1,11 +1,11 @@
 # TGRV YouTube Channel Full Stats Report
-- **Generated:** 2026-12-09 06:19 IST
+- **Generated:** 2026-12-09 06:27 IST
 - **Channel:** TGRV Labs (`@tgrvlabs`)
 - **Subscribers:** 14 | **Total Views:** 19,878 | **Total Videos:** 32
 
 ## Channel Benchmarks
 - **Videos Fetched:** 32
-- **Average Views / Video:** 656.8 | **Median Views / Video:** 474.5
+- **Average Views / Video:** 655.8 | **Median Views / Video:** 474.5
 - **Total Likes:** 252 | **Total Comments:** 5 | **Overall Engagement Rate:** 1.22%
 
 ## Last 30 Days Analytics (YouTube Analytics API)
@@ -17,11 +17,11 @@
 | Hour (IST) | Videos | Avg Views | Median Views |
 |---|---:|---:|---:|
 | 05:00 IST | 1 | 1,505.0 | 1,505.0 |
-| 20:00 IST | 6 | 771.2 | 783.5 |
-| 11:00 IST | 6 | 763.2 | 766.5 |
+| 20:00 IST | 6 | 766.0 | 768.0 |
+| 11:00 IST | 6 | 763.0 | 766.5 |
 | 14:00 IST | 6 | 588.2 | 361.5 |
 | 08:00 IST | 6 | 530.0 | 226.0 |
-| 17:00 IST | 7 | 513.9 | 173.0 |
+| 17:00 IST | 7 | 514.0 | 173.0 |
 
 ## All Videos (32 total, sorted by views)
 | # | Title | Published (IST) | Dur (s) | Views | Likes | Comments | Eng % | Avg Ret % | Subs + | URL |
@@ -30,7 +30,7 @@
 | 2 | Why Is There a Hole in Your Airplane Window? | 2026-12-03 05:21 IST | 38 | 1,505 | 23 | 0 | 1.53% | 66.1 | 1 | https://www.youtube.com/shorts/tcP6y-ivo04 |
 | 3 | Why a Runway Can Change Its Number Without Moving | 2026-12-05 08:56 IST | 35 | 1,454 | 17 | 0 | 1.17% | 54.0 | 0 | https://www.youtube.com/shorts/CuQxDqaZyFw |
 | 4 | Why Train Wheels Aren’t Flat | 2026-12-03 20:56 IST | 58 | 1,451 | 20 | 0 | 1.38% | 56.0 | 1 | https://www.youtube.com/shorts/37nv6ga7a6k |
-| 5 | Why Shipping Containers Have Ridges | 2026-12-05 11:56 IST | 33 | 1,411 | 19 | 0 | 1.35% | 111.8 | 1 | https://www.youtube.com/shorts/mv3ojjGc8QI |
+| 5 | Why Shipping Containers Have Ridges | 2026-12-05 11:56 IST | 33 | 1,410 | 19 | 0 | 1.35% | 111.8 | 1 | https://www.youtube.com/shorts/mv3ojjGc8QI |
 | 6 | The Lake That Made Its Canal Run Backward | 2026-12-03 17:57 IST | 48 | 1,398 | 7 | 0 | 0.5% | 58.8 | 1 | https://www.youtube.com/shorts/YANCzhmSai0 |
 | 7 | Earth’s Deepest Scientific Borehole, Explained | 2026-12-04 20:57 IST | 47 | 1,318 | 15 | 0 | 1.14% | 84.7 | 1 | https://www.youtube.com/shorts/u78ViAq7vG4 |
 | 8 | Earth’s Forgotten Copper Ring | 2026-12-06 11:56 IST | 37 | 1,287 | 20 | 0 | 1.55% | 82.0 | 0 | https://www.youtube.com/shorts/gjD6GepgZPM |
@@ -38,9 +38,9 @@
 | 10 | The Ship Behind ‘Neither Confirm Nor Deny’ | 2026-12-03 11:57 IST | 33 | 1,119 | 11 | 1 | 1.07% | 63.0 | 1 | https://www.youtube.com/shorts/p-lJuYh9KEs |
 | 11 | The Stump That Changed Korea’s Border Rules | 2026-12-06 17:57 IST | 31 | 1,107 | 4 | 0 | 0.36% | 46.2 | 0 | https://www.youtube.com/shorts/JN0idMMtiEI |
 | 12 | The Ice Aircraft Carrier Britain Never Built | 2026-12-06 20:57 IST | 37 | 970 | 13 | 0 | 1.34% | 71.2 | 0 | https://www.youtube.com/shorts/0shQlA4Ern8 |
-| 13 | The Data You Don’t See | 2026-12-08 17:57 IST | 52 | 902 | 5 | 0 | 0.55% | - | - | https://www.youtube.com/shorts/MrgcHhTlCuM |
+| 13 | The Data You Don’t See | 2026-12-08 17:57 IST | 52 | 903 | 5 | 0 | 0.55% | - | - | https://www.youtube.com/shorts/MrgcHhTlCuM |
 | 14 | The Soviet ‘Ship’ That Flew | 2026-12-04 14:55 IST | 33 | 821 | 4 | 1 | 0.61% | 66.0 | 0 | https://www.youtube.com/shorts/BO19tB-RfP8 |
-| 15 | The PlayStation Nintendo and Sony Never Sold | 2026-12-07 20:56 IST | 38 | 597 | 10 | 0 | 1.68% | - | - | https://www.youtube.com/shorts/bt90qgeQ6Y8 |
+| 15 | The PlayStation Nintendo and Sony Never Sold | 2026-12-07 20:56 IST | 38 | 566 | 10 | 0 | 1.77% | - | - | https://www.youtube.com/shorts/bt90qgeQ6Y8 |
 | 16 | The CIA’s Cat Experiment | 2026-12-06 14:57 IST | 43 | 535 | 3 | 0 | 0.56% | 95.3 | 0 | https://www.youtube.com/shorts/KlCcpi3JEVs |
 | 17 | Why the Door to Hell Grew Dimmer | 2026-12-04 11:57 IST | 51 | 414 | 6 | 0 | 1.45% | 100.5 | 0 | https://www.youtube.com/shorts/RJwwgecdgTg |
 | 18 | When Pepsi Warned Coca-Cola | 2026-12-07 11:56 IST | 31 | 313 | 3 | 0 | 0.96% | 54.4 | 0 | https://www.youtube.com/shorts/VLVpqg1TyHQ |
