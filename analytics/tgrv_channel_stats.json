@@ -1,5 +1,5 @@
 {
-  "generated_at_ist": "2026-12-09 06:10 IST",
+  "generated_at_ist": "2026-12-09 06:19 IST",
   "channel": {
     "id": "UCX5cIa0cJfdNlXsQdB3NVEw",
     "title": "TGRV Labs",
@@ -28,19 +28,19 @@
     {
       "hour_ist": "20:00 IST",
       "video_count": 6,
-      "avg_views": 771.5,
-      "median_views": 784.5
+      "avg_views": 771.2,
+      "median_views": 783.5
     },
     {
       "hour_ist": "11:00 IST",
       "video_count": 6,
-      "avg_views": 763.0,
+      "avg_views": 763.2,
       "median_views": 766.5
     },
     {
       "hour_ist": "14:00 IST",
       "video_count": 6,
-      "avg_views": 588.0,
+      "avg_views": 588.2,
       "median_views": 361.5
     },
     {
@@ -57,7 +57,15 @@
     }
   ],
   "analytics_last_30d": {
-    "note": "YouTube Analytics API skipped (optional): <HttpError 403 when requesting https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DMINE&startDate=2026-11-09&endDate=2026-12"
+    "views": 19097,
+    "estimatedMinutesWatched": 5279,
+    "averageViewDuration": 31,
+    "averageViewPercentage": 72.22,
+    "likes": 230,
+    "comments": 6,
+    "shares": 3,
+    "subscribersGained": 10,
+    "subscribersLost": 0
   },
   "videos": [
     {
@@ -76,7 +84,12 @@
       "engagement_rate_pct": 1.81,
       "tags": [],
       "description_preview": "The U.S. Army built a research camp inside Greenland’s ice sheet. The camp didn’t last, but the core scientists brought up revealed ancient plants beneath more ",
-      "url": "https://www.youtube.com/shorts/AuiCErjNZOs"
+      "url": "https://www.youtube.com/shorts/AuiCErjNZOs",
+      "avg_view_duration_sec": 40,
+      "avg_view_pct": 68.1,
+      "watch_minutes_90d": 816,
+      "shares_90d": 0,
+      "subs_gained_90d": 1
     },
     {
       "id": "tcP6y-ivo04",
@@ -94,7 +107,12 @@
       "engagement_rate_pct": 1.53,
       "tags": [],
       "description_preview": "That tiny hole isn’t a leak to the outside. It balances pressure around the middle pane so the outer pane carries the load and the middle one can serve as a bac",
-      "url": "https://www.youtube.com/shorts/tcP6y-ivo04"
+      "url": "https://www.youtube.com/shorts/tcP6y-ivo04",
+      "avg_view_duration_sec": 25,
+      "avg_view_pct": 66.1,
+      "watch_minutes_90d": 329,
+      "shares_90d": 0,
+      "subs_gained_90d": 1
     },
     {
       "id": "CuQxDqaZyFw",
@@ -112,7 +130,12 @@
       "engagement_rate_pct": 1.17,
       "tags": [],
       "description_preview": "Tampa’s runway markings changed in 2011 even though the runway stayed put. The clue is magnetic north and the way airports round a heading.  #TGRVLABS #Aviation",
-      "url": "https://www.youtube.com/shorts/CuQxDqaZyFw"
+      "url": "https://www.youtube.com/shorts/CuQxDqaZyFw",
+      "avg_view_duration_sec": 18,
+      "avg_view_pct": 54.0,
+      "watch_minutes_90d": 253,
+      "shares_90d": 1,
+      "subs_gained_90d": 0
     },
     {
       "id": "37nv6ga7a6k",
@@ -130,7 +153,12 @@
       "engagement_rate_pct": 1.38,
       "tags": [],
       "description_preview": "Both wheels turn together, but the outside rail is longer. Here’s how a tapered tread solves that problem, and when the flange comes into play.  #TGRVLABS #Rail",
-      "url": "https://www.youtube.com/shorts/37nv6ga7a6k"
+      "url": "https://www.youtube.com/shorts/37nv6ga7a6k",
+      "avg_view_duration_sec": 32,
+      "avg_view_pct": 56.0,
+      "watch_minutes_90d": 446,
+      "shares_90d": 0,
+      "subs_gained_90d": 1
     },
     {
       "id": "mv3ojjGc8QI",
@@ -140,7 +168,7 @@
       "duration_iso": "PT33S",
       "duration_sec": 33,
       "privacy": "public",
-      "views": 1410,
+      "views": 1411,
       "likes": 19,
       "comments": 0,
       "like_rate_pct": 1.35,
@@ -148,7 +176,12 @@
       "engagement_rate_pct": 1.35,
       "tags": [],
       "description_preview": "A sheet of paper explains why thin steel walls have those folds. But the part that carries an entire stack is somewhere else.  #TGRVLABS #ShippingContainers #Ev",
-      "url": "https://www.youtube.com/shorts/mv3ojjGc8QI"
+      "url": "https://www.youtube.com/shorts/mv3ojjGc8QI",
+      "avg_view_duration_sec": 36,
+      "avg_view_pct": 111.8,
+      "watch_minutes_90d": 466,
+      "shares_90d": 0,
+      "subs_gained_90d": 1
     },
     {
       "id": "YANCzhmSai0",
@@ -166,7 +199,12 @@
       "engagement_rate_pct": 0.5,
       "tags": [],
       "description_preview": "In 1980, Lake Peigneur began draining into a Louisiana salt mine. Its outlet canal went from draining the lake to refilling it with saltier water. Here’s what i",
-      "url": "https://www.youtube.com/shorts/YANCzhmSai0"
+      "url": "https://www.youtube.com/shorts/YANCzhmSai0",
+      "avg_view_duration_sec": 28,
+      "avg_view_pct": 58.8,
+      "watch_minutes_90d": 402,
+      "shares_90d": 0,
+      "subs_gained_90d": 1
     },
     {
       "id": "u78ViAq7vG4",
@@ -184,7 +222,12 @@
       "engagement_rate_pct": 1.14,
       "tags": [],
       "description_preview": "The Kola borehole reached a recorded 12,262 metres without drilling through the crust. Here’s what made it hard to go farther and why a longer well isn’t necess",
-      "url": "https://www.youtube.com/shorts/u78ViAq7vG4"
+      "url": "https://www.youtube.com/shorts/u78ViAq7vG4",
+      "avg_view_duration_sec": 39,
+      "avg_view_pct": 84.7,
+      "watch_minutes_90d": 468,
+      "shares_90d": 0,
+      "subs_gained_90d": 1
     },
     {
       "id": "gjD6GepgZPM",
@@ -202,7 +245,12 @@
       "engagement_rate_pct": 1.55,
       "tags": [],
       "description_preview": "An early communications experiment briefly gave Earth a ring made of tiny pieces of copper. The test addressed a radio problem, then left behind a very differen",
-      "url": "https://www.youtube.com/shorts/gjD6GepgZPM"
+      "url": "https://www.youtube.com/shorts/gjD6GepgZPM",
+      "avg_view_duration_sec": 30,
+      "avg_view_pct": 82.0,
+      "watch_minutes_90d": 337,
+      "shares_90d": 0,
+      "subs_gained_90d": 0
     },
     {
       "id": "03csSFAqXs4",
@@ -220,7 +268,12 @@
       "engagement_rate_pct": 0.74,
       "tags": [],
       "description_preview": "In 1956, reporters and then the public were shown a secret tunnel in East Berlin. The CIA’s later account explains why the Soviets already knew about it before ",
-      "url": "https://www.youtube.com/shorts/03csSFAqXs4"
+      "url": "https://www.youtube.com/shorts/03csSFAqXs4",
+      "avg_view_duration_sec": 28,
+      "avg_view_pct": 83.9,
+      "watch_minutes_90d": 317,
+      "shares_90d": 0,
+      "subs_gained_90d": 0
     },
     {
       "id": "p-lJuYh9KEs",
@@ -238,7 +291,12 @@
       "engagement_rate_pct": 1.07,
       "tags": [],
       "description_preview": "Before it became a stock answer, ‘neither confirm nor deny’ was the U.S. government’s response to reporters asking what the Glomar Explorer had really done. Dec",
-      "url": "https://www.youtube.com/shorts/p-lJuYh9KEs"
+      "url": "https://www.youtube.com/shorts/p-lJuYh9KEs",
+      "avg_view_duration_sec": 20,
+      "avg_view_pct": 63.0,
+      "watch_minutes_90d": 198,
+      "shares_90d": 1,
+      "subs_gained_90d": 1
     },
     {
       "id": "JN0idMMtiEI",
@@ -256,7 +314,12 @@
       "engagement_rate_pct": 0.36,
       "tags": [],
       "description_preview": "After Arthur Bonifas and Mark Barrett were killed in 1976, the Korean DMZ crisis continued at the negotiating table. The agreement that followed changed how mil",
-      "url": "https://www.youtube.com/shorts/JN0idMMtiEI"
+      "url": "https://www.youtube.com/shorts/JN0idMMtiEI",
+      "avg_view_duration_sec": 14,
+      "avg_view_pct": 46.2,
+      "watch_minutes_90d": 127,
+      "shares_90d": 0,
+      "subs_gained_90d": 0
     },
     {
       "id": "0shQlA4Ern8",
@@ -274,7 +337,12 @@
       "engagement_rate_pct": 1.34,
       "tags": [],
       "description_preview": "A wartime experiment left a trace in Alberta’s Patricia Lake. The full-size ice airstrip remained a proposal. Here’s what the archive photos actually show.  #TG",
-      "url": "https://www.youtube.com/shorts/0shQlA4Ern8"
+      "url": "https://www.youtube.com/shorts/0shQlA4Ern8",
+      "avg_view_duration_sec": 26,
+      "avg_view_pct": 71.2,
+      "watch_minutes_90d": 204,
+      "shares_90d": 0,
+      "subs_gained_90d": 0
     },
     {
       "id": "MrgcHhTlCuM",
@@ -310,7 +378,12 @@
       "engagement_rate_pct": 0.61,
       "tags": [],
       "description_preview": "It looked like a ship with wings. The Soviet KM skimmed above the Caspian Sea because flying close to the water changes how air flows around a wing.  #TGRVLABS ",
-      "url": "https://www.youtube.com/shorts/BO19tB-RfP8"
+      "url": "https://www.youtube.com/shorts/BO19tB-RfP8",
+      "avg_view_duration_sec": 21,
+      "avg_view_pct": 66.0,
+      "watch_minutes_90d": 128,
+      "shares_90d": 0,
+      "subs_gained_90d": 0
     },
     {
       "id": "bt90qgeQ6Y8",
@@ -320,12 +393,12 @@
       "duration_iso": "PT38S",
       "duration_sec": 38,
       "privacy": "public",
-      "views": 599,
+      "views": 597,
       "likes": 10,
       "comments": 0,
-      "like_rate_pct": 1.67,
+      "like_rate_pct": 1.68,
       "comment_rate_pct": 0.0,
-      "engagement_rate_pct": 1.67,
+      "engagement_rate_pct": 1.68,
       "tags": [],
       "description_preview": "Before the PlayStation you know, Sony built a prototype that took Super Nintendo cartridges and discs. The hardware never shipped, but the name did.  #TGRVLABS ",
       "url": "https://www.youtube.com/shorts/bt90qgeQ6Y8"
@@ -346,7 +419,12 @@
       "engagement_rate_pct": 0.56,
       "tags": [],
       "description_preview": "A declassified CIA memo confirms that its cat experiment was abandoned. The familiar taxi story is more disputed than the retellings suggest. Here’s where the r",
-      "url": "https://www.youtube.com/shorts/KlCcpi3JEVs"
+      "url": "https://www.youtube.com/shorts/KlCcpi3JEVs",
+      "avg_view_duration_sec": 40,
+      "avg_view_pct": 95.3,
+      "watch_minutes_90d": 192,
+      "shares_90d": 0,
+      "subs_gained_90d": 0
     },
     {
       "id": "RJwwgecdgTg",
@@ -364,7 +442,12 @@
       "engagement_rate_pct": 1.45,
       "tags": [],
       "description_preview": "The familiar 1971 origin story isn’t confirmed. Satellite images do show something concrete: the glow from Turkmenistan’s Darvaza crater weakened between 2022 a",
-      "url": "https://www.youtube.com/shorts/RJwwgecdgTg"
+      "url": "https://www.youtube.com/shorts/RJwwgecdgTg",
+      "avg_view_duration_sec": 51,
+      "avg_view_pct": 100.5,
+      "watch_minutes_90d": 196,
+      "shares_90d": 0,
+      "subs_gained_90d": 0
     },
     {
       "id": "VLVpqg1TyHQ",
@@ -382,7 +465,12 @@
       "engagement_rate_pct": 0.96,
       "tags": [],
       "description_preview": "Someone tried to sell Coca-Cola’s secrets to Pepsi. Pepsi sent a copy of the offer to Coke instead, and the buyer who showed up wasn’t from Pepsi at all.  #TGRV",
-      "url": "https://www.youtube.com/shorts/VLVpqg1TyHQ"
+      "url": "https://www.youtube.com/shorts/VLVpqg1TyHQ",
+      "avg_view_duration_sec": 16,
+      "avg_view_pct": 54.4,
+      "watch_minutes_90d": 12,
+      "shares_90d": 0,
+      "subs_gained_90d": 0
     },
     {
       "id": "wjgVkbAMGQA",
@@ -400,7 +488,12 @@
       "engagement_rate_pct": 2.81,
       "tags": [],
       "description_preview": "Picture a place in the Pacific almost 2,700 kilometres from the nearest shore. Point Nemo is a single coordinate. The spacecraft graveyard it’s often confused w",
-      "url": "https://www.youtube.com/shorts/wjgVkbAMGQA"
+      "url": "https://www.youtube.com/shorts/wjgVkbAMGQA",
+      "avg_view_duration_sec": 64,
+      "avg_view_pct": 131.6,
+      "watch_minutes_90d": 141,
+      "shares_90d": 0,
+      "subs_gained_90d": 1
     },
     {
       "id": "Oj5hKLbTNrc",
@@ -418,7 +511,12 @@
       "engagement_rate_pct": 2.91,
       "tags": [],
       "description_preview": "A sealed ecosystem lost oxygen faster than its plants could replace it. The crew had to get oxygen from outside, and the surprising clue was in the concrete.  #",
-      "url": "https://www.youtube.com/shorts/Oj5hKLbTNrc"
+      "url": "https://www.youtube.com/shorts/Oj5hKLbTNrc",
+      "avg_view_duration_sec": 37,
+      "avg_view_pct": 61.3,
+      "watch_minutes_90d": 79,
+      "shares_90d": 1,
+      "subs_gained_90d": 1
     },
     {
       "id": "dNPxLCUMH6Q",
@@ -436,7 +534,12 @@
       "engagement_rate_pct": 2.13,
       "tags": [],
       "description_preview": "Pepsi’s Soviet business used barter when rubles were hard to convert. One deal involved retired vessels sold for scrap; a separate 1990 agreement called for new",
-      "url": "https://www.youtube.com/shorts/dNPxLCUMH6Q"
+      "url": "https://www.youtube.com/shorts/dNPxLCUMH6Q",
+      "avg_view_duration_sec": 59,
+      "avg_view_pct": 144.0,
+      "watch_minutes_90d": 89,
+      "shares_90d": 0,
+      "subs_gained_90d": 0
     },
     {
       "id": "rYRqafxv8tg",
@@ -454,7 +557,12 @@
       "engagement_rate_pct": 2.31,
       "tags": [],
       "description_preview": "Without correction, GPS satellite clocks would gain about 38 millionths of a second a day. Here’s why that tiny difference matters to the blue dot on your phone",
-      "url": "https://www.youtube.com/shorts/rYRqafxv8tg"
+      "url": "https://www.youtube.com/shorts/rYRqafxv8tg",
+      "avg_view_duration_sec": 32,
+      "avg_view_pct": 58.8,
+      "watch_minutes_90d": 45,
+      "shares_90d": 0,
+      "subs_gained_90d": 0
     },
     {
       "id": "Wrc94ICjgk4",
@@ -472,7 +580,12 @@
       "engagement_rate_pct": 1.2,
       "tags": [],
       "description_preview": "In 1962, Starfish Prime made the sky over Hawaii glow. The light faded, but extra radiation lingered in orbit. Investigators later linked Telstar 1’s failure to",
-      "url": "https://www.youtube.com/shorts/Wrc94ICjgk4"
+      "url": "https://www.youtube.com/shorts/Wrc94ICjgk4",
+      "avg_view_duration_sec": 20,
+      "avg_view_pct": 51.8,
+      "watch_minutes_90d": 20,
+      "shares_90d": 0,
+      "subs_gained_90d": 0
     },
     {
       "id": "ISNG3aNWEhE",
@@ -490,7 +603,12 @@
       "engagement_rate_pct": 0.0,
       "tags": [],
       "description_preview": "The number under a grocery barcode isn’t the price. It’s the backup if the scanner can’t read the bars, and the last digit can flag a typo before checkout.  #TG",
-      "url": "https://www.youtube.com/shorts/ISNG3aNWEhE"
+      "url": "https://www.youtube.com/shorts/ISNG3aNWEhE",
+      "avg_view_duration_sec": 11,
+      "avg_view_pct": 42.1,
+      "watch_minutes_90d": 4,
+      "shares_90d": 0,
+      "subs_gained_90d": 0
     },
     {
       "id": "aONrcLHIP7E",
@@ -536,7 +654,7 @@
       "duration_iso": "PT1M3S",
       "duration_sec": 63,
       "privacy": "public",
-      "views": 19,
+      "views": 20,
       "likes": 0,
       "comments": 0,
       "like_rate_pct": 0.0,
@@ -602,7 +720,12 @@
       "engagement_rate_pct": 16.67,
       "tags": [],
       "description_preview": "Fold A4 in half and it becomes a smaller version of itself. That makes it easy to scale a design between A sizes. The U.S. and Canada often use Letter instead. ",
-      "url": "https://www.youtube.com/shorts/0o1Oo1WcU-w"
+      "url": "https://www.youtube.com/shorts/0o1Oo1WcU-w",
+      "avg_view_duration_sec": 29,
+      "avg_view_pct": 62.8,
+      "watch_minutes_90d": 0,
+      "shares_90d": 0,
+      "subs_gained_90d": 0
     },
     {
       "id": "Pv5Oln18yBM",
@@ -638,7 +761,12 @@
       "engagement_rate_pct": 0.0,
       "tags": [],
       "description_preview": "In GTA 6, even getting into a car can slow you down. That little moment gets at why some players love the new Vice City and others miss the pace of the old GTA.",
-      "url": "https://www.youtube.com/shorts/zPtCTrDz264"
+      "url": "https://www.youtube.com/shorts/zPtCTrDz264",
+      "avg_view_duration_sec": 17,
+      "avg_view_pct": 3.9,
+      "watch_minutes_90d": 0,
+      "shares_90d": 0,
+      "subs_gained_90d": 0
     }
   ],
   "error": null
