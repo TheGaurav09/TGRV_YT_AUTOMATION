@@ -24,6 +24,16 @@ SCOPES = [
     "https://www.googleapis.com/auth/documents",
 ]
 
+CREDIT_PREFIXES = (
+    "credits:",
+    "research:",
+    "footage:",
+    "visuals:",
+    "archival images:",
+    "representative footage:",
+    "music:",
+)
+
 
 def get_google_credentials() -> Credentials:
     creds = Credentials(
@@ -48,6 +58,20 @@ def extract_drive_file_id(url: str) -> str:
     return m.group(1) if m else ""
 
 
+def match_episode_heading(text: str) -> tuple[str, str] | None:
+    """Match both classic 'EP38 | Title' and Daily Shorts 'TGRV-2026-12-03 | Title' headings."""
+    m_ep = re.match(r"^EP(\d+)\s*\|\s*(.+)$", text, re.IGNORECASE)
+    if m_ep:
+        ep_num = int(m_ep.group(1))
+        return f"ep{ep_num:02d}", m_ep.group(2).strip()
+
+    m_tgrv = re.match(r"^(TGRV-[A-Za-z0-9_-]+)\s*\|\s*(.+)$", text, re.IGNORECASE)
+    if m_tgrv:
+        return m_tgrv.group(1).lower(), m_tgrv.group(2).strip()
+
+    return None
+
+
 def parse_tgrv_doc(docs_svc) -> list[dict]:
     doc = docs_svc.documents().get(documentId=LOG_DOC_ID).execute()
     episodes = []
@@ -58,6 +82,7 @@ def parse_tgrv_doc(docs_svc) -> list[dict]:
             continue
         end_idx = item.get("endIndex", 1)
         para = item["paragraph"]
+        style_type = para.get("paragraphStyle", {}).get("namedStyleType", "")
 
         parts = []
         labeled_links = []
@@ -73,19 +98,24 @@ def parse_tgrv_doc(docs_svc) -> list[dict]:
 
         text = "".join(parts).strip()
 
-        # Heading format: EP38 | Why Is There a Hole in Your Airplane Window?
-        m = re.match(r"^EP(\d+)\s*\|\s*(.+)$", text, re.IGNORECASE)
-        if m:
+        # Section dividers like '# Daily Shorts' close out the previous episode cleanly
+        if style_type == "HEADING_1":
             if current:
                 episodes.append(current)
-            ep_num = int(m.group(1))
+                current = None
+            continue
+
+        matched = match_episode_heading(text)
+        if matched:
+            if current:
+                episodes.append(current)
+            ep_key, ep_title = matched
             current = {
-                "episode_key": f"ep{ep_num:02d}",
-                "episode_num": ep_num,
-                "title": m.group(2).strip(),
+                "episode_key": ep_key,
+                "title": ep_title,
                 "description": "",
                 "hashtags": "",
-                "credits": "",
+                "credits_lines": [],
                 "video_file_id": "",
                 "thumbnail_file_id": "",
                 "already_posted_in_doc": False,
@@ -116,15 +146,18 @@ def parse_tgrv_doc(docs_svc) -> list[dict]:
 
         if text.startswith("#"):
             current["hashtags"] = text
-        elif lower.startswith("credits:"):
-            current["credits"] = text
+        elif any(lower.startswith(p) for p in CREDIT_PREFIXES):
+            current["credits_lines"].append(text)
         elif not current["description"]:
             current["description"] = text
-        elif not current["hashtags"] and not current["credits"] and not current["video_file_id"]:
+        elif not current["hashtags"] and not current["credits_lines"] and not current["video_file_id"]:
             current["description"] = (current["description"] + "\n" + text).strip()
 
     if current:
         episodes.append(current)
+
+    for ep in episodes:
+        ep["credits"] = "\n".join(ep["credits_lines"]).strip()
     return episodes
 
 
