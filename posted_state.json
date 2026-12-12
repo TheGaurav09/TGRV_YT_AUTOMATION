@@ -532,6 +532,19 @@
         "url": "https://www.youtube.com/shorts/57OcigagwYE",
         "thumbnail_set": true
       }
+    },
+    "tgrv-2026-12-12": {
+      "title": "Why Fire Turns Round in Space",
+      "video_file_id": "1jZwMlc3hJeFQK9G5dPRcy681VuGuyske",
+      "thumbnail_file_id": "15000z7HKYW9g8IAmu1IIOOEaNAGdlrCk",
+      "posted_at_ist": "2026-12-12 08:56 IST",
+      "ai_reason": "It offers an immediate counterintuitive visual hook tapping into everyday physics and space science, the topic category that drove the channel's highest-performing breakout short.",
+      "youtube": {
+        "status": "LIVE",
+        "id": "Sc21kM9_55I",
+        "url": "https://www.youtube.com/shorts/Sc21kM9_55I",
+        "thumbnail_set": true
+      }
     }
   }
 }
