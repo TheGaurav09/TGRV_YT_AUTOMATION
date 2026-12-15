@@ -623,6 +623,19 @@
         "url": "https://www.youtube.com/shorts/TC5oIjgLxZ4",
         "thumbnail_set": true
       }
+    },
+    "tgrv-2026-12-15": {
+      "title": "The Feather That Fell Like a Hammer",
+      "video_file_id": "11shLW_NS0gblYEo9c-8VYMkpO6a2d7zO",
+      "thumbnail_file_id": "1OSuZWKG1c0XRZUukH7XynRsG3juUjFMk",
+      "posted_at_ist": "2026-12-15 08:56 IST",
+      "ai_reason": "Capitalizes on proven viewer interest in space physics while delivering a classic, compelling curiosity hook about Galileo's gravity experiment on the Moon.",
+      "youtube": {
+        "status": "LIVE",
+        "id": "uHLA2hw3Yss",
+        "url": "https://www.youtube.com/shorts/uHLA2hw3Yss",
+        "thumbnail_set": true
+      }
     }
   }
 }
