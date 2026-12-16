@@ -636,6 +636,19 @@
         "url": "https://www.youtube.com/shorts/uHLA2hw3Yss",
         "thumbnail_set": true
       }
+    },
+    "tgrv-2026-12-16": {
+      "title": "How the Panama Canal Lifts Ships Without Pumps",
+      "video_file_id": "17gJsTM2m7G2YsAx5Am4_Qyexab5b2Qmu",
+      "thumbnail_file_id": "16r8U2O75FdUMbbfEfy9VBcyjjvGqtBH8",
+      "posted_at_ist": "2026-12-16 08:56 IST",
+      "ai_reason": "It offers a strong engineering curiosity hook about gravity-powered mechanics that fits well with the channel's focus on practical science phenomena.",
+      "youtube": {
+        "status": "LIVE",
+        "id": "hsCg6fahpsM",
+        "url": "https://www.youtube.com/shorts/hsCg6fahpsM",
+        "thumbnail_set": true
+      }
     }
   }
 }
