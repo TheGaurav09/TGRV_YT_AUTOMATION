@@ -649,6 +649,19 @@
         "url": "https://www.youtube.com/shorts/hsCg6fahpsM",
         "thumbnail_set": true
       }
+    },
+    "tgrv-2026-12-17": {
+      "title": "Why Water Skates on a Hot Pan",
+      "video_file_id": "1uwna67cJ1uqeAThil2JsAD5SkaOlTIis",
+      "thumbnail_file_id": "1BGcjpJXsBNuTN4_it6hT-2vePpZjP1Yx",
+      "posted_at_ist": "2026-12-17 08:56 IST",
+      "ai_reason": "Deterministic queue order fallback",
+      "youtube": {
+        "status": "LIVE",
+        "id": "cUsOUcAoKK0",
+        "url": "https://www.youtube.com/shorts/cUsOUcAoKK0",
+        "thumbnail_set": true
+      }
     }
   }
 }
