@@ -1,22 +1,22 @@
 {
-  "generated_at_ist": "2026-12-17 06:00 IST",
+  "generated_at_ist": "2026-12-18 06:00 IST",
   "channel": {
     "id": "UCX5cIa0cJfdNlXsQdB3NVEw",
     "title": "TGRV Labs",
     "custom_url": "@tgrvlabs",
     "published_at": "2024-04-05T16:08:50.820059Z",
-    "subscribers": 15,
-    "total_views": 24750,
-    "total_videos": 39
+    "subscribers": 16,
+    "total_views": 25614,
+    "total_videos": 40
   },
   "summary": {
-    "videos_fetched": 40,
-    "total_views_across_fetched": 24921,
-    "total_likes_across_fetched": 295,
+    "videos_fetched": 41,
+    "total_views_across_fetched": 25805,
+    "total_likes_across_fetched": 299,
     "total_comments_across_fetched": 4,
-    "avg_views_per_video": 623.0,
-    "median_views_per_video": 302.5,
-    "overall_engagement_rate_pct": 1.2
+    "avg_views_per_video": 629.4,
+    "median_views_per_video": 318.0,
+    "overall_engagement_rate_pct": 1.17
   },
   "posting_hour_performance_ist": [
     {
@@ -28,42 +28,42 @@
     {
       "hour_ist": "20:00 IST",
       "video_count": 7,
-      "avg_views": 717.1,
-      "median_views": 757.0
+      "avg_views": 717.3,
+      "median_views": 758.0
     },
     {
       "hour_ist": "11:00 IST",
       "video_count": 8,
-      "avg_views": 711.8,
-      "median_views": 724.5
+      "avg_views": 712.0,
+      "median_views": 725.0
     },
     {
       "hour_ist": "14:00 IST",
       "video_count": 6,
-      "avg_views": 603.8,
+      "avg_views": 604.5,
       "median_views": 372.5
     },
     {
       "hour_ist": "08:00 IST",
-      "video_count": 10,
-      "avg_views": 512.9,
-      "median_views": 196.0
+      "video_count": 11,
+      "avg_views": 545.9,
+      "median_views": 225.0
     },
     {
       "hour_ist": "17:00 IST",
       "video_count": 8,
-      "avg_views": 493.8,
+      "avg_views": 493.9,
       "median_views": 128.5
     }
   ],
   "analytics_last_30d": {
-    "views": 23532,
-    "estimatedMinutesWatched": 6026,
-    "averageViewDuration": 30,
-    "averageViewPercentage": 70.21,
-    "likes": 276,
+    "views": 24979,
+    "estimatedMinutesWatched": 6998,
+    "averageViewDuration": 31,
+    "averageViewPercentage": 72.84,
+    "likes": 298,
     "comments": 6,
-    "shares": 6,
+    "shares": 7,
     "subscribersGained": 14,
     "subscribersLost": 0
   },
@@ -76,7 +76,7 @@
       "duration_iso": "PT1M",
       "duration_sec": 60,
       "privacy": "public",
-      "views": 1944,
+      "views": 1948,
       "likes": 34,
       "comments": 0,
       "like_rate_pct": 1.75,
@@ -86,8 +86,8 @@
       "description_preview": "The U.S. Army built a research camp inside Greenland’s ice sheet. The camp didn’t last, but the core scientists brought up revealed ancient plants beneath more ",
       "url": "https://www.youtube.com/shorts/AuiCErjNZOs",
       "avg_view_duration_sec": 40,
-      "avg_view_pct": 68.0,
-      "watch_minutes_90d": 819,
+      "avg_view_pct": 67.9,
+      "watch_minutes_90d": 821,
       "shares_90d": 1,
       "subs_gained_90d": 1
     },
@@ -99,15 +99,20 @@
       "duration_iso": "PT47S",
       "duration_sec": 47,
       "privacy": "public",
-      "views": 1568,
+      "views": 1621,
       "likes": 22,
       "comments": 0,
-      "like_rate_pct": 1.4,
+      "like_rate_pct": 1.36,
       "comment_rate_pct": 0.0,
-      "engagement_rate_pct": 1.4,
+      "engagement_rate_pct": 1.36,
       "tags": [],
       "description_preview": "A cargo ship rises with no crane in sight. At the Panama Canal’s original locks, gravity carries water downhill into a chamber, and the ship floats up with it. ",
-      "url": "https://www.youtube.com/shorts/hsCg6fahpsM"
+      "url": "https://www.youtube.com/shorts/hsCg6fahpsM",
+      "avg_view_duration_sec": 47,
+      "avg_view_pct": 100.6,
+      "watch_minutes_90d": 966,
+      "shares_90d": 1,
+      "subs_gained_90d": 0
     },
     {
       "id": "tcP6y-ivo04",
@@ -186,7 +191,7 @@
       "duration_iso": "PT33S",
       "duration_sec": 33,
       "privacy": "public",
-      "views": 1424,
+      "views": 1425,
       "likes": 19,
       "comments": 0,
       "like_rate_pct": 1.33,
@@ -370,7 +375,7 @@
       "duration_iso": "PT46S",
       "duration_sec": 46,
       "privacy": "public",
-      "views": 1035,
+      "views": 1036,
       "likes": 12,
       "comments": 0,
       "like_rate_pct": 1.16,
@@ -409,6 +414,24 @@
       "subs_gained_90d": 0
     },
     {
+      "id": "cUsOUcAoKK0",
+      "title": "Why Water Skates on a Hot Pan",
+      "published_at_ist": "2026-12-17 08:55 IST",
+      "publish_hour_ist": 8,
+      "duration_iso": "PT36S",
+      "duration_sec": 36,
+      "privacy": "public",
+      "views": 823,
+      "likes": 4,
+      "comments": 0,
+      "like_rate_pct": 0.49,
+      "comment_rate_pct": 0.0,
+      "engagement_rate_pct": 0.49,
+      "tags": [],
+      "description_preview": "Water should boil away on hot metal. But on a much hotter surface, a drop can skate on a thin layer of its own vapour. That’s the Leidenfrost effect.  #TGRVLABS",
+      "url": "https://www.youtube.com/shorts/cUsOUcAoKK0"
+    },
+    {
       "id": "BO19tB-RfP8",
       "title": "The Soviet ‘Ship’ That Flew",
       "published_at_ist": "2026-12-04 14:55 IST",
@@ -439,12 +462,12 @@
       "duration_iso": "PT38S",
       "duration_sec": 38,
       "privacy": "public",
-      "views": 757,
+      "views": 758,
       "likes": 12,
       "comments": 0,
-      "like_rate_pct": 1.59,
+      "like_rate_pct": 1.58,
       "comment_rate_pct": 0.0,
-      "engagement_rate_pct": 1.59,
+      "engagement_rate_pct": 1.58,
       "tags": [],
       "description_preview": "Before the PlayStation you know, Sony built a prototype that took Super Nintendo cartridges and discs. The hardware never shipped, but the name did.  #TGRVLABS ",
       "url": "https://www.youtube.com/shorts/bt90qgeQ6Y8",
@@ -518,7 +541,7 @@
       "description_preview": "Someone tried to sell Coca-Cola’s secrets to Pepsi. Pepsi sent a copy of the offer to Coke instead, and the buyer who showed up wasn’t from Pepsi at all.  #TGRV",
       "url": "https://www.youtube.com/shorts/VLVpqg1TyHQ",
       "avg_view_duration_sec": 14,
-      "avg_view_pct": 47.6,
+      "avg_view_pct": 46.8,
       "watch_minutes_90d": 18,
       "shares_90d": 0,
       "subs_gained_90d": 0
@@ -747,9 +770,9 @@
       "tags": [],
       "description_preview": "A headstone in Spain carries two names. One belonged to a person who never existed; the other belongs to the Welsh man whose story the inscription finally tells",
       "url": "https://www.youtube.com/shorts/iY_OFycjZ1E",
-      "avg_view_duration_sec": 17,
-      "avg_view_pct": 44.0,
-      "watch_minutes_90d": 12,
+      "avg_view_duration_sec": 18,
+      "avg_view_pct": 45.3,
+      "watch_minutes_90d": 13,
       "shares_90d": 0,
       "subs_gained_90d": 0
     },
@@ -807,17 +830,17 @@
       "duration_iso": "PT50S",
       "duration_sec": 50,
       "privacy": "public",
-      "views": 51,
+      "views": 52,
       "likes": 2,
       "comments": 0,
-      "like_rate_pct": 3.92,
+      "like_rate_pct": 3.85,
       "comment_rate_pct": 0.0,
-      "engagement_rate_pct": 3.92,
+      "engagement_rate_pct": 3.85,
       "tags": [],
       "description_preview": "The James Webb Space Telescope’s 18 primary mirror segments look like solid gold. Together they use only about 48 grams. Here’s what that thin layer does that t",
       "url": "https://www.youtube.com/shorts/4f2ClChSBxw",
-      "avg_view_duration_sec": 28,
-      "avg_view_pct": 57.5,
+      "avg_view_duration_sec": 26,
+      "avg_view_pct": 53.4,
       "watch_minutes_90d": 11,
       "shares_90d": 0,
       "subs_gained_90d": 0
@@ -839,9 +862,9 @@
       "tags": [],
       "description_preview": "Apollo 15 astronaut Dave Scott dropped a geology hammer and a falcon feather from about the same height. They landed together within the accuracy of the demonst",
       "url": "https://www.youtube.com/shorts/uHLA2hw3Yss",
-      "avg_view_duration_sec": 21,
-      "avg_view_pct": 54.4,
-      "watch_minutes_90d": 5,
+      "avg_view_duration_sec": 23,
+      "avg_view_pct": 59.5,
+      "watch_minutes_90d": 6,
       "shares_90d": 0,
       "subs_gained_90d": 0
     },
@@ -978,8 +1001,8 @@
       "description_preview": "Cambridge researchers wanted to know whether there was coffee left before walking downstairs. Their little black-and-white camera feed went from a lab network t",
       "url": "https://www.youtube.com/shorts/fhOCx0QnBIs",
       "avg_view_duration_sec": 29,
-      "avg_view_pct": 64.0,
-      "watch_minutes_90d": 0,
+      "avg_view_pct": 63.7,
+      "watch_minutes_90d": 1,
       "shares_90d": 0,
       "subs_gained_90d": 0
     }
