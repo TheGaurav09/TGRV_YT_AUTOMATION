@@ -1,22 +1,22 @@
 {
-  "generated_at_ist": "2026-12-21 06:00 IST",
+  "generated_at_ist": "2026-12-22 06:00 IST",
   "channel": {
     "id": "UCX5cIa0cJfdNlXsQdB3NVEw",
     "title": "TGRV Labs",
     "custom_url": "@tgrvlabs",
     "published_at": "2024-04-05T16:08:50.820059Z",
-    "subscribers": 17,
-    "total_views": 27769,
-    "total_videos": 42
+    "subscribers": 18,
+    "total_views": 29042,
+    "total_videos": 43
   },
   "summary": {
-    "videos_fetched": 43,
-    "total_views_across_fetched": 27834,
-    "total_likes_across_fetched": 322,
+    "videos_fetched": 44,
+    "total_views_across_fetched": 29892,
+    "total_likes_across_fetched": 356,
     "total_comments_across_fetched": 4,
-    "avg_views_per_video": 647.3,
-    "median_views_per_video": 414.0,
-    "overall_engagement_rate_pct": 1.17
+    "avg_views_per_video": 679.4,
+    "median_views_per_video": 475.0,
+    "overall_engagement_rate_pct": 1.2
   },
   "posting_hour_performance_ist": [
     {
@@ -32,21 +32,21 @@
       "median_views": 758.0
     },
     {
+      "hour_ist": "08:00 IST",
+      "video_count": 14,
+      "avg_views": 717.6,
+      "median_views": 533.0
+    },
+    {
       "hour_ist": "11:00 IST",
       "video_count": 8,
       "avg_views": 712.4,
       "median_views": 725.0
     },
     {
-      "hour_ist": "08:00 IST",
-      "video_count": 13,
-      "avg_views": 614.8,
-      "median_views": 287.0
-    },
-    {
       "hour_ist": "14:00 IST",
       "video_count": 6,
-      "avg_views": 609.3,
+      "avg_views": 610.0,
       "median_views": 372.5
     },
     {
@@ -57,17 +57,35 @@
     }
   ],
   "analytics_last_30d": {
-    "views": 28001,
-    "estimatedMinutesWatched": 7729,
+    "views": 28037,
+    "estimatedMinutesWatched": 7739,
     "averageViewDuration": 31,
-    "averageViewPercentage": 71.71,
-    "likes": 325,
+    "averageViewPercentage": 71.69,
+    "likes": 326,
     "comments": 6,
     "shares": 7,
     "subscribersGained": 16,
     "subscribersLost": 0
   },
   "videos": [
+    {
+      "id": "gWoAgZYXRKY",
+      "title": "The Secret Code on NASA’s Mars Parachute",
+      "published_at_ist": "2026-12-21 08:58 IST",
+      "publish_hour_ist": 8,
+      "duration_iso": "PT48S",
+      "duration_sec": 48,
+      "privacy": "public",
+      "views": 2052,
+      "likes": 34,
+      "comments": 0,
+      "like_rate_pct": 1.66,
+      "comment_rate_pct": 0.0,
+      "engagement_rate_pct": 1.66,
+      "tags": [],
+      "description_preview": "When Perseverance’s parachute opened above Mars, two colors spelled out a motto in binary. The outer band hid the coordinates of the lab that built the rover.  ",
+      "url": "https://www.youtube.com/shorts/gWoAgZYXRKY"
+    },
     {
       "id": "AuiCErjNZOs",
       "title": "Camp Century: The Camp Inside Greenland’s Ice",
@@ -76,7 +94,7 @@
       "duration_iso": "PT1M",
       "duration_sec": 60,
       "privacy": "public",
-      "views": 1977,
+      "views": 1981,
       "likes": 35,
       "comments": 0,
       "like_rate_pct": 1.77,
@@ -87,7 +105,7 @@
       "url": "https://www.youtube.com/shorts/AuiCErjNZOs",
       "avg_view_duration_sec": 40,
       "avg_view_pct": 68.0,
-      "watch_minutes_90d": 825,
+      "watch_minutes_90d": 830,
       "shares_90d": 1,
       "subs_gained_90d": 1
     },
@@ -110,7 +128,7 @@
       "url": "https://www.youtube.com/shorts/hsCg6fahpsM",
       "avg_view_duration_sec": 47,
       "avg_view_pct": 101.3,
-      "watch_minutes_90d": 1057,
+      "watch_minutes_90d": 1058,
       "shares_90d": 1,
       "subs_gained_90d": 0
     },
@@ -398,7 +416,7 @@
       "duration_iso": "PT46S",
       "duration_sec": 46,
       "privacy": "public",
-      "views": 1008,
+      "views": 1010,
       "likes": 9,
       "comments": 0,
       "like_rate_pct": 0.89,
@@ -409,7 +427,7 @@
       "url": "https://www.youtube.com/shorts/Hi6aldg7Sws",
       "avg_view_duration_sec": 26,
       "avg_view_pct": 57.5,
-      "watch_minutes_90d": 254,
+      "watch_minutes_90d": 255,
       "shares_90d": 0,
       "subs_gained_90d": 0
     },
@@ -500,8 +518,8 @@
       "description_preview": "On the International Space Station, astronaut Don Pettit put cornstarch and water on a laptop speaker. Shake the mixture and it can grow wobbly, finger-like col",
       "url": "https://www.youtube.com/shorts/8UroZo_T1kE",
       "avg_view_duration_sec": 15,
-      "avg_view_pct": 35.2,
-      "watch_minutes_90d": 124,
+      "avg_view_pct": 35.1,
+      "watch_minutes_90d": 126,
       "shares_90d": 0,
       "subs_gained_90d": 1
     },
@@ -638,8 +656,8 @@
       "description_preview": "A sealed ecosystem lost oxygen faster than its plants could replace it. The crew had to get oxygen from outside, and the surprising clue was in the concrete.  #",
       "url": "https://www.youtube.com/shorts/Oj5hKLbTNrc",
       "avg_view_duration_sec": 36,
-      "avg_view_pct": 60.3,
-      "watch_minutes_90d": 79,
+      "avg_view_pct": 60.6,
+      "watch_minutes_90d": 80,
       "shares_90d": 1,
       "subs_gained_90d": 1
     },
