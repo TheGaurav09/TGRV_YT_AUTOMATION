@@ -701,6 +701,19 @@
         "url": "https://www.youtube.com/shorts/gWoAgZYXRKY",
         "thumbnail_set": true
       }
+    },
+    "tgrv-2026-12-22": {
+      "title": "Why Rocks Move by Themselves in Death Valley",
+      "video_file_id": "157OaoUO0AoI0YG3bqU8R0BzpuBb8YgqZ",
+      "thumbnail_file_id": "1ikU_ZuDJ_kPtpf94Qsr-V6957QJcV5QA",
+      "posted_at_ist": "2026-12-22 08:56 IST",
+      "ai_reason": "Deterministic queue order fallback",
+      "youtube": {
+        "status": "LIVE",
+        "id": "r8UOh_fcpdQ",
+        "url": "https://www.youtube.com/shorts/r8UOh_fcpdQ",
+        "thumbnail_set": true
+      }
     }
   }
 }
