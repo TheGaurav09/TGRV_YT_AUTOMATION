@@ -1,21 +1,21 @@
 {
-  "generated_at_ist": "2026-12-22 06:00 IST",
+  "generated_at_ist": "2026-12-23 06:00 IST",
   "channel": {
     "id": "UCX5cIa0cJfdNlXsQdB3NVEw",
     "title": "TGRV Labs",
     "custom_url": "@tgrvlabs",
     "published_at": "2024-04-05T16:08:50.820059Z",
     "subscribers": 18,
-    "total_views": 29042,
-    "total_videos": 43
+    "total_views": 31298,
+    "total_videos": 44
   },
   "summary": {
-    "videos_fetched": 44,
-    "total_views_across_fetched": 29892,
-    "total_likes_across_fetched": 356,
+    "videos_fetched": 45,
+    "total_views_across_fetched": 31467,
+    "total_likes_across_fetched": 373,
     "total_comments_across_fetched": 4,
-    "avg_views_per_video": 679.4,
-    "median_views_per_video": 475.0,
+    "avg_views_per_video": 699.3,
+    "median_views_per_video": 536.0,
     "overall_engagement_rate_pct": 1.2
   },
   "posting_hour_performance_ist": [
@@ -26,16 +26,16 @@
       "median_views": 1505.0
     },
     {
+      "hour_ist": "08:00 IST",
+      "video_count": 15,
+      "avg_views": 774.6,
+      "median_views": 779.0
+    },
+    {
       "hour_ist": "20:00 IST",
       "video_count": 7,
       "avg_views": 718.1,
       "median_views": 758.0
-    },
-    {
-      "hour_ist": "08:00 IST",
-      "video_count": 14,
-      "avg_views": 717.6,
-      "median_views": 533.0
     },
     {
       "hour_ist": "11:00 IST",
@@ -46,7 +46,7 @@
     {
       "hour_ist": "14:00 IST",
       "video_count": 6,
-      "avg_views": 610.0,
+      "avg_views": 610.5,
       "median_views": 372.5
     },
     {
@@ -57,14 +57,14 @@
     }
   ],
   "analytics_last_30d": {
-    "views": 28037,
-    "estimatedMinutesWatched": 7739,
+    "views": 29226,
+    "estimatedMinutesWatched": 8152,
     "averageViewDuration": 31,
-    "averageViewPercentage": 71.69,
-    "likes": 326,
+    "averageViewPercentage": 71.55,
+    "likes": 351,
     "comments": 6,
-    "shares": 7,
-    "subscribersGained": 16,
+    "shares": 8,
+    "subscribersGained": 17,
     "subscribersLost": 0
   },
   "videos": [
@@ -76,15 +76,20 @@
       "duration_iso": "PT48S",
       "duration_sec": 48,
       "privacy": "public",
-      "views": 2052,
-      "likes": 34,
+      "views": 2499,
+      "likes": 40,
       "comments": 0,
-      "like_rate_pct": 1.66,
+      "like_rate_pct": 1.6,
       "comment_rate_pct": 0.0,
-      "engagement_rate_pct": 1.66,
+      "engagement_rate_pct": 1.6,
       "tags": [],
       "description_preview": "When Perseverance’s parachute opened above Mars, two colors spelled out a motto in binary. The outer band hid the coordinates of the lab that built the rover.  ",
-      "url": "https://www.youtube.com/shorts/gWoAgZYXRKY"
+      "url": "https://www.youtube.com/shorts/gWoAgZYXRKY",
+      "avg_view_duration_sec": 33,
+      "avg_view_pct": 69.8,
+      "watch_minutes_90d": 409,
+      "shares_90d": 1,
+      "subs_gained_90d": 1
     },
     {
       "id": "AuiCErjNZOs",
@@ -94,18 +99,18 @@
       "duration_iso": "PT1M",
       "duration_sec": 60,
       "privacy": "public",
-      "views": 1981,
+      "views": 1984,
       "likes": 35,
       "comments": 0,
-      "like_rate_pct": 1.77,
+      "like_rate_pct": 1.76,
       "comment_rate_pct": 0.0,
-      "engagement_rate_pct": 1.77,
+      "engagement_rate_pct": 1.76,
       "tags": [],
       "description_preview": "The U.S. Army built a research camp inside Greenland’s ice sheet. The camp didn’t last, but the core scientists brought up revealed ancient plants beneath more ",
       "url": "https://www.youtube.com/shorts/AuiCErjNZOs",
       "avg_view_duration_sec": 40,
-      "avg_view_pct": 68.0,
-      "watch_minutes_90d": 830,
+      "avg_view_pct": 67.8,
+      "watch_minutes_90d": 834,
       "shares_90d": 1,
       "subs_gained_90d": 1
     },
@@ -117,12 +122,12 @@
       "duration_iso": "PT47S",
       "duration_sec": 47,
       "privacy": "public",
-      "views": 1646,
+      "views": 1648,
       "likes": 22,
       "comments": 0,
-      "like_rate_pct": 1.34,
+      "like_rate_pct": 1.33,
       "comment_rate_pct": 0.0,
-      "engagement_rate_pct": 1.34,
+      "engagement_rate_pct": 1.33,
       "tags": [],
       "description_preview": "A cargo ship rises with no crane in sight. At the Panama Canal’s original locks, gravity carries water downhill into a chamber, and the ship floats up with it. ",
       "url": "https://www.youtube.com/shorts/hsCg6fahpsM",
@@ -317,6 +322,24 @@
       "subs_gained_90d": 0
     },
     {
+      "id": "r8UOh_fcpdQ",
+      "title": "Why Rocks Move by Themselves in Death Valley",
+      "published_at_ist": "2026-12-22 08:56 IST",
+      "publish_hour_ist": 8,
+      "duration_iso": "PT48S",
+      "duration_sec": 48,
+      "privacy": "public",
+      "views": 1122,
+      "likes": 11,
+      "comments": 0,
+      "like_rate_pct": 0.98,
+      "comment_rate_pct": 0.0,
+      "engagement_rate_pct": 0.98,
+      "tags": [],
+      "description_preview": "Stones on Death Valley’s Racetrack Playa leave trails across the dry lakebed. Actual field photographs and footage reveal how floating ice driven by a gentle wi",
+      "url": "https://www.youtube.com/shorts/r8UOh_fcpdQ"
+    },
+    {
       "id": "p-lJuYh9KEs",
       "title": "The Ship Behind ‘Neither Confirm Nor Deny’",
       "published_at_ist": "2026-12-03 11:57 IST",
@@ -416,7 +439,7 @@
       "duration_iso": "PT46S",
       "duration_sec": 46,
       "privacy": "public",
-      "views": 1010,
+      "views": 1011,
       "likes": 9,
       "comments": 0,
       "like_rate_pct": 0.89,
@@ -426,7 +449,7 @@
       "description_preview": "The round end of a Prince Rupert’s drop can take a hammer blow, but break the thin tail and the whole thing shatters. High-speed footage shows why the way glass",
       "url": "https://www.youtube.com/shorts/Hi6aldg7Sws",
       "avg_view_duration_sec": 26,
-      "avg_view_pct": 57.5,
+      "avg_view_pct": 57.3,
       "watch_minutes_90d": 255,
       "shares_90d": 0,
       "subs_gained_90d": 0
@@ -519,7 +542,7 @@
       "url": "https://www.youtube.com/shorts/8UroZo_T1kE",
       "avg_view_duration_sec": 15,
       "avg_view_pct": 35.1,
-      "watch_minutes_90d": 126,
+      "watch_minutes_90d": 125,
       "shares_90d": 0,
       "subs_gained_90d": 1
     },
@@ -1023,8 +1046,8 @@
       "tags": [],
       "description_preview": "Before it went in boxes, Bubble Wrap was meant for walls. The wallpaper flopped, and so did a greenhouse experiment. Then IBM found a reason to put those air po",
       "url": "https://www.youtube.com/shorts/o-SEDZJjRCk",
-      "avg_view_duration_sec": 29,
-      "avg_view_pct": 63.3,
+      "avg_view_duration_sec": 27,
+      "avg_view_pct": 58.8,
       "watch_minutes_90d": 4,
       "shares_90d": 0,
       "subs_gained_90d": 0
