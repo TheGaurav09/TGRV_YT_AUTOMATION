@@ -714,6 +714,19 @@
         "url": "https://www.youtube.com/shorts/r8UOh_fcpdQ",
         "thumbnail_set": true
       }
+    },
+    "tgrv-2026-12-23": {
+      "title": "Why Hermit Crabs Have to Find a Bigger Home",
+      "video_file_id": "1Yaq70c4wRfa2L_CWJosMCmvY7k-eeS_-",
+      "thumbnail_file_id": "1Y0quAxfVEm0bfoC06BurDsIbgdWnDPrl",
+      "posted_at_ist": "2026-12-23 08:57 IST",
+      "ai_reason": "Deterministic queue order fallback",
+      "youtube": {
+        "status": "LIVE",
+        "id": "1AY-5-gZTQo",
+        "url": "https://www.youtube.com/shorts/1AY-5-gZTQo",
+        "thumbnail_set": true
+      }
     }
   }
 }
