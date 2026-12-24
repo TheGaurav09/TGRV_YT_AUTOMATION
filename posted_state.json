@@ -740,6 +740,19 @@
         "url": "https://www.youtube.com/shorts/b8C-WMZ5P0A",
         "thumbnail_set": true
       }
+    },
+    "tgrv-2026-12-27": {
+      "title": "The Maps That Fixed a Moon Rover",
+      "video_file_id": "195orzOBkp6b8JL51TpIZKqrCuFvNe5fD",
+      "thumbnail_file_id": "1EMaTNxR7OgI6HrcwJBgWBONGsheWfivF",
+      "posted_at_ist": "2026-12-24 14:56 IST",
+      "ai_reason": "This episode leverages a compelling NASA space-engineering narrative with a strong problem-solving hook, echoing the high engagement seen in our top-performing video about NASA's Mars parachute code.",
+      "youtube": {
+        "status": "LIVE",
+        "id": "Fzla1F8ZHnM",
+        "url": "https://www.youtube.com/shorts/Fzla1F8ZHnM",
+        "thumbnail_set": true
+      }
     }
   }
 }
