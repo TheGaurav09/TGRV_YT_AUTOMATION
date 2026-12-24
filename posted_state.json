@@ -766,6 +766,19 @@
         "url": "https://www.youtube.com/shorts/AC37K97TUWI",
         "thumbnail_set": true
       }
+    },
+    "tgrv-2027-01-14": {
+      "title": "How Astronauts Turn Urine Into Drinking Water",
+      "video_file_id": "1_xJbnAmXXbb7cBaRnR3VB3tOZZzhMuSE",
+      "thumbnail_file_id": "1pB-MJh47jW9uT5XqhAENy6LcQmd8h2v0",
+      "posted_at_ist": "2026-12-24 20:57 IST",
+      "ai_reason": "This episode leverages a compelling space-engineering curiosity hook that aligns with the channel's highest-performing space-related content.",
+      "youtube": {
+        "status": "LIVE",
+        "id": "AynyDXPn238",
+        "url": "https://www.youtube.com/shorts/AynyDXPn238",
+        "thumbnail_set": true
+      }
     }
   }
 }
