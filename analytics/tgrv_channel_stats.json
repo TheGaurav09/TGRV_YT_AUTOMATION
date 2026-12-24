@@ -1,22 +1,22 @@
 {
-  "generated_at_ist": "2026-12-23 06:00 IST",
+  "generated_at_ist": "2026-12-24 06:00 IST",
   "channel": {
     "id": "UCX5cIa0cJfdNlXsQdB3NVEw",
     "title": "TGRV Labs",
     "custom_url": "@tgrvlabs",
     "published_at": "2024-04-05T16:08:50.820059Z",
-    "subscribers": 18,
-    "total_views": 31298,
-    "total_videos": 44
+    "subscribers": 20,
+    "total_views": 32939,
+    "total_videos": 45
   },
   "summary": {
-    "videos_fetched": 45,
-    "total_views_across_fetched": 31467,
-    "total_likes_across_fetched": 373,
+    "videos_fetched": 46,
+    "total_views_across_fetched": 33375,
+    "total_likes_across_fetched": 418,
     "total_comments_across_fetched": 4,
-    "avg_views_per_video": 699.3,
-    "median_views_per_video": 536.0,
-    "overall_engagement_rate_pct": 1.2
+    "avg_views_per_video": 725.5,
+    "median_views_per_video": 647.0,
+    "overall_engagement_rate_pct": 1.26
   },
   "posting_hour_performance_ist": [
     {
@@ -27,14 +27,14 @@
     },
     {
       "hour_ist": "08:00 IST",
-      "video_count": 15,
-      "avg_views": 774.6,
-      "median_views": 779.0
+      "video_count": 16,
+      "avg_views": 845.2,
+      "median_views": 889.0
     },
     {
       "hour_ist": "20:00 IST",
       "video_count": 7,
-      "avg_views": 718.1,
+      "avg_views": 718.3,
       "median_views": 758.0
     },
     {
@@ -46,7 +46,7 @@
     {
       "hour_ist": "14:00 IST",
       "video_count": 6,
-      "avg_views": 610.5,
+      "avg_views": 611.0,
       "median_views": 372.5
     },
     {
@@ -57,13 +57,13 @@
     }
   ],
   "analytics_last_30d": {
-    "views": 29226,
-    "estimatedMinutesWatched": 8152,
+    "views": 31499,
+    "estimatedMinutesWatched": 8978,
     "averageViewDuration": 31,
-    "averageViewPercentage": 71.55,
-    "likes": 351,
+    "averageViewPercentage": 71.71,
+    "likes": 375,
     "comments": 6,
-    "shares": 8,
+    "shares": 9,
     "subscribersGained": 17,
     "subscribersLost": 0
   },
@@ -76,19 +76,19 @@
       "duration_iso": "PT48S",
       "duration_sec": 48,
       "privacy": "public",
-      "views": 2499,
+      "views": 2595,
       "likes": 40,
       "comments": 0,
-      "like_rate_pct": 1.6,
+      "like_rate_pct": 1.54,
       "comment_rate_pct": 0.0,
-      "engagement_rate_pct": 1.6,
+      "engagement_rate_pct": 1.54,
       "tags": [],
       "description_preview": "When Perseverance’s parachute opened above Mars, two colors spelled out a motto in binary. The outer band hid the coordinates of the lab that built the rover.  ",
       "url": "https://www.youtube.com/shorts/gWoAgZYXRKY",
-      "avg_view_duration_sec": 33,
-      "avg_view_pct": 69.8,
-      "watch_minutes_90d": 409,
-      "shares_90d": 1,
+      "avg_view_duration_sec": 39,
+      "avg_view_pct": 82.2,
+      "watch_minutes_90d": 934,
+      "shares_90d": 2,
       "subs_gained_90d": 1
     },
     {
@@ -99,7 +99,7 @@
       "duration_iso": "PT1M",
       "duration_sec": 60,
       "privacy": "public",
-      "views": 1984,
+      "views": 1986,
       "likes": 35,
       "comments": 0,
       "like_rate_pct": 1.76,
@@ -110,9 +110,27 @@
       "url": "https://www.youtube.com/shorts/AuiCErjNZOs",
       "avg_view_duration_sec": 40,
       "avg_view_pct": 67.8,
-      "watch_minutes_90d": 834,
+      "watch_minutes_90d": 835,
       "shares_90d": 1,
       "subs_gained_90d": 1
+    },
+    {
+      "id": "1AY-5-gZTQo",
+      "title": "Why Hermit Crabs Have to Find a Bigger Home",
+      "published_at_ist": "2026-12-23 08:57 IST",
+      "publish_hour_ist": 8,
+      "duration_iso": "PT55S",
+      "duration_sec": 55,
+      "privacy": "public",
+      "views": 1797,
+      "likes": 45,
+      "comments": 0,
+      "like_rate_pct": 2.5,
+      "comment_rate_pct": 0.0,
+      "engagement_rate_pct": 2.5,
+      "tags": [],
+      "description_preview": "This Caribbean hermit crab is not shedding its own exoskeleton. It is voluntarily moving into an empty snail shell. See why a borrowed shell cannot grow with it",
+      "url": "https://www.youtube.com/shorts/1AY-5-gZTQo"
     },
     {
       "id": "hsCg6fahpsM",
@@ -133,7 +151,7 @@
       "url": "https://www.youtube.com/shorts/hsCg6fahpsM",
       "avg_view_duration_sec": 47,
       "avg_view_pct": 101.3,
-      "watch_minutes_90d": 1058,
+      "watch_minutes_90d": 1059,
       "shares_90d": 1,
       "subs_gained_90d": 0
     },
@@ -191,7 +209,7 @@
       "duration_iso": "PT58S",
       "duration_sec": 58,
       "privacy": "public",
-      "views": 1451,
+      "views": 1452,
       "likes": 20,
       "comments": 0,
       "like_rate_pct": 1.38,
@@ -329,15 +347,20 @@
       "duration_iso": "PT48S",
       "duration_sec": 48,
       "privacy": "public",
-      "views": 1122,
+      "views": 1131,
       "likes": 11,
       "comments": 0,
-      "like_rate_pct": 0.98,
+      "like_rate_pct": 0.97,
       "comment_rate_pct": 0.0,
-      "engagement_rate_pct": 0.98,
+      "engagement_rate_pct": 0.97,
       "tags": [],
       "description_preview": "Stones on Death Valley’s Racetrack Playa leave trails across the dry lakebed. Actual field photographs and footage reveal how floating ice driven by a gentle wi",
-      "url": "https://www.youtube.com/shorts/r8UOh_fcpdQ"
+      "url": "https://www.youtube.com/shorts/r8UOh_fcpdQ",
+      "avg_view_duration_sec": 24,
+      "avg_view_pct": 51.6,
+      "watch_minutes_90d": 299,
+      "shares_90d": 0,
+      "subs_gained_90d": 0
     },
     {
       "id": "p-lJuYh9KEs",
@@ -439,7 +462,7 @@
       "duration_iso": "PT46S",
       "duration_sec": 46,
       "privacy": "public",
-      "views": 1011,
+      "views": 1013,
       "likes": 9,
       "comments": 0,
       "like_rate_pct": 0.89,
@@ -449,8 +472,8 @@
       "description_preview": "The round end of a Prince Rupert’s drop can take a hammer blow, but break the thin tail and the whole thing shatters. High-speed footage shows why the way glass",
       "url": "https://www.youtube.com/shorts/Hi6aldg7Sws",
       "avg_view_duration_sec": 26,
-      "avg_view_pct": 57.3,
-      "watch_minutes_90d": 255,
+      "avg_view_pct": 57.2,
+      "watch_minutes_90d": 256,
       "shares_90d": 0,
       "subs_gained_90d": 0
     },
@@ -541,7 +564,7 @@
       "description_preview": "On the International Space Station, astronaut Don Pettit put cornstarch and water on a laptop speaker. Shake the mixture and it can grow wobbly, finger-like col",
       "url": "https://www.youtube.com/shorts/8UroZo_T1kE",
       "avg_view_duration_sec": 15,
-      "avg_view_pct": 35.1,
+      "avg_view_pct": 35.2,
       "watch_minutes_90d": 125,
       "shares_90d": 0,
       "subs_gained_90d": 1
@@ -807,12 +830,12 @@
       "duration_iso": "PT46S",
       "duration_sec": 46,
       "privacy": "public",
-      "views": 105,
+      "views": 106,
       "likes": 2,
       "comments": 0,
-      "like_rate_pct": 1.9,
+      "like_rate_pct": 1.89,
       "comment_rate_pct": 0.0,
-      "engagement_rate_pct": 1.9,
+      "engagement_rate_pct": 1.89,
       "tags": [],
       "description_preview": "Buzz Aldrin stands in direct sunlight under a black sky. A simple camera setting explains why the stars disappear, and an Apollo 16 ultraviolet photograph shows",
       "url": "https://www.youtube.com/shorts/hJhGXW0bjyM",
