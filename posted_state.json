@@ -727,6 +727,19 @@
         "url": "https://www.youtube.com/shorts/1AY-5-gZTQo",
         "thumbnail_set": true
       }
+    },
+    "tgrv-2026-12-24": {
+      "title": "A Giant Cell That Builds Its Own Highways",
+      "video_file_id": "1XUBKKLctcZnsntbbn1RgS-xPeiQrSnYF",
+      "thumbnail_file_id": "1BMr6_rdk4grMoE-IV8JhIJJ6SNrTw4Bc",
+      "posted_at_ist": "2026-12-24 11:57 IST",
+      "ai_reason": "Deterministic queue order fallback",
+      "youtube": {
+        "status": "LIVE",
+        "id": "b8C-WMZ5P0A",
+        "url": "https://www.youtube.com/shorts/b8C-WMZ5P0A",
+        "thumbnail_set": true
+      }
     }
   }
 }
