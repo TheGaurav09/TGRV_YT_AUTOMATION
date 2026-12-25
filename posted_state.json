@@ -779,6 +779,19 @@
         "url": "https://www.youtube.com/shorts/AynyDXPn238",
         "thumbnail_set": true
       }
+    },
+    "tgrv-2026-12-26": {
+      "title": "The Metal That Jumps When Heated",
+      "video_file_id": "1JjV-WRHI9t1xARU7ZcUUdTMcULjTFif7",
+      "thumbnail_file_id": "1dvrTlbJ96NY46EgrsRg2l7-QsPx1BypX",
+      "posted_at_ist": "2026-12-25 08:57 IST",
+      "ai_reason": "Deterministic queue order fallback",
+      "youtube": {
+        "status": "LIVE",
+        "id": "cCsYVJxTcOw",
+        "url": "https://www.youtube.com/shorts/cCsYVJxTcOw",
+        "thumbnail_set": true
+      }
     }
   }
 }
