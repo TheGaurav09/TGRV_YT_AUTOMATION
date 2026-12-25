@@ -831,6 +831,19 @@
         "url": "https://www.youtube.com/shorts/VAYMhZlnfIY",
         "thumbnail_set": true
       }
+    },
+    "tgrv-2026-12-28": {
+      "title": "The Glass Lens That Changed Lighthouses",
+      "video_file_id": "1uSrGYob3vGmxLT4NdNEzyBd-RQ9hEADT",
+      "thumbnail_file_id": "1yHZD2cgZyWlUqiRrzr1B9Nhh55ZcvUsA",
+      "posted_at_ist": "2026-12-25 20:57 IST",
+      "ai_reason": "Deterministic queue order fallback",
+      "youtube": {
+        "status": "LIVE",
+        "id": "AXKpN1dTO1A",
+        "url": "https://www.youtube.com/shorts/AXKpN1dTO1A",
+        "thumbnail_set": true
+      }
     }
   }
 }
