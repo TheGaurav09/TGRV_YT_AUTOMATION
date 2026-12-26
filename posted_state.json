@@ -844,6 +844,19 @@
         "url": "https://www.youtube.com/shorts/AXKpN1dTO1A",
         "thumbnail_set": true
       }
+    },
+    "tgrv-2026-12-31": {
+      "title": "The Clever Reason Shopping Carts Fit Together",
+      "video_file_id": "1i1vO7gYxa_UR8iYcvO0wRGlkIgy3izDa",
+      "thumbnail_file_id": "1ZWR9jAvYUVRrxEEjcyaWxdNyDpBz4234",
+      "posted_at_ist": "2026-12-26 08:57 IST",
+      "ai_reason": "Deterministic queue order fallback",
+      "youtube": {
+        "status": "LIVE",
+        "id": "YMkmsTOC0Zs",
+        "url": "https://www.youtube.com/shorts/YMkmsTOC0Zs",
+        "thumbnail_set": true
+      }
     }
   }
 }
