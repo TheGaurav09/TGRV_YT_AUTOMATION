@@ -896,6 +896,19 @@
         "url": "https://www.youtube.com/shorts/ovfLC5VkbZc",
         "thumbnail_set": true
       }
+    },
+    "tgrv-2027-01-02": {
+      "title": "The Toy That Made Pictures Move Before Movies",
+      "video_file_id": "1WINH8QOqTZzk7F3AjTwo9olg3IXY5lTV",
+      "thumbnail_file_id": "1rJtmFliTq56towPW7uTBYpiSuWra48ti",
+      "posted_at_ist": "2026-12-26 20:56 IST",
+      "ai_reason": "Deterministic queue order fallback",
+      "youtube": {
+        "status": "LIVE",
+        "id": "WkifLi0sIyA",
+        "url": "https://www.youtube.com/shorts/WkifLi0sIyA",
+        "thumbnail_set": true
+      }
     }
   }
 }
