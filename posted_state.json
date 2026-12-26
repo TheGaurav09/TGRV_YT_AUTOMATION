@@ -870,6 +870,19 @@
         "url": "https://www.youtube.com/shorts/yaBcUrXjMR4",
         "thumbnail_set": true
       }
+    },
+    "tgrv-2027-01-01": {
+      "title": "Why Water Towers Are So Tall",
+      "video_file_id": "1AHg9r_D38pQRr5g1TdZucbiGWeYxYAoy",
+      "thumbnail_file_id": "1Ucxe1bWlHChx4_4AIRxeXAxUGZQ0r7QI",
+      "posted_at_ist": "2026-12-26 14:57 IST",
+      "ai_reason": "This episode features a direct, relatable curiosity hook about everyday infrastructure and physics, aligning with the channel's top-performing engineering and practical science Shorts.",
+      "youtube": {
+        "status": "LIVE",
+        "id": "zpvFJvbdxzI",
+        "url": "https://www.youtube.com/shorts/zpvFJvbdxzI",
+        "thumbnail_set": true
+      }
     }
   }
 }
